@@ -1,4 +1,3 @@
-# README - OOP Ex4
 
 **Author: Lior Abramovich**
 
