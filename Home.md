@@ -1,1 +1,5 @@
-Welcome to the OOP-Ex4 wiki!
+# README - OOP Ex4
+
+**Author: Lior Abramovich**
+
+![A4](https://e7.pngegg.com/pngimages/405/350/png-clipart-pokemon-logo-pokemon-logo.png)
